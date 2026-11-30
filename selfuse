@@ -4516,6 +4516,15 @@
       "url": "http://www.52top.com.cn:678/downloads/migu.txt"
     },
     {
+      "name": "正常自用",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/zyong",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+
+    {
       "name": "🏡宫殿TV🏡",
       "type": 0,
       "url": "https://gongdian.top/tv/iptv",
