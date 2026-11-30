@@ -1151,16 +1151,26 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
+      "name": "正常自用",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/zyong",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
       "name": "央视频",
       "api": "./yangshipin.py",
       "ext": {},
       "type": 3
+      "playerType": 2
     },
     {
       "name": "央视频网链",
       "api": "https://gitee.com/kevin0973/lc/raw/master/lib/yangshipin.py",
       "ext": {},
       "type": 3
+      "playerType": 2
     },
     {
       "name": "自测",
