@@ -1162,14 +1162,14 @@
       "name": "央视频",
       "api": "./yangshipin.py",
       "ext": {},
-      "type": 3
+      "type": 3,
       "playerType": 2
     },
     {
       "name": "央视频网链",
       "api": "https://gitee.com/kevin0973/lc/raw/master/lib/yangshipin.py",
       "ext": {},
-      "type": 3
+      "type": 3,
       "playerType": 2
     },
     {
