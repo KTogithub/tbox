@@ -648,13 +648,22 @@
       "playerType": 2
     },
     {
-      "name": "正常自用",
+      "name": "正常自用e",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/zyong",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/jnbb/he/result.txt",
       "timeout": 10,
       "changeable": 1,
       "playerType": 2
     },
+    {
+      "name": "正常自用b",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/jnbb/b/result.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+
     {
       "name": "Kimentanm",
       "type": 0,
