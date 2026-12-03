@@ -1,19 +1,19 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261125/5vRA/0X0/easy11.25.png;md5;4aff1106223fb502b9d945f7b580d98e",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261203/jSVh/0X0/easy12.02.png;md5;c6b30559d6070466f8d4c34ae7ef46f7",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic2.ziyuan.wang/user/Easy/2026/11/easy1_856a9fd04a026.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "首页 | 本接口免费",
+      "name": "首页 | 🐧熵侦（shāng zhēn）",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
     },
     {
       "key": "配置中心",
-      "name": "中控台 | 🐧熵侦（shāng zhēn）",
+      "name": "配置中心 | 本接口免费",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -26,18 +26,282 @@
     },
     {
       "key": "本地",
-      "name": "本机影库 | 11.25",
+      "name": "本机影库 | 12.02-2",
       "type": 3,
       "api": "csp_LocalFile"
     },
     {
+      "key": "预告",
+      "name": "新映 | 预告",
+      "type": 3,
+      "api": "csp_YGP",
+      "searchable": 0
+    },
+    {
+      "key": "小霸王本地",
+      "name": "🎮红白机 | 游戏(推荐默壳)",
+      "type": 3,
+      "api": "csp_AppXBW",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "timeout": 60
+    },
+    {
+      "key": "玩偶",
+      "name": "布偶 | 4K",
+      "type": 3,
+      "api": "csp_Wogg",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://www.wogg.live",
+          "https://woggpan.888484.xyz",
+          "https://wogg.xxooo.cf",
+          "https://woggpan.xxooo.cf"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "快映",
+      "name": "速映 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "http://xsayang.fun",
+          "http://38.76.197.172:12521"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "木偶",
+      "name": "傀儡 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://123.666291.xyz",
+          "https://666.666291.xyz",
+          "https://www.muou.site",
+          "https://www.muou.asia"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "闪电",
+      "name": "惊雷 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "http://oo.sduc.site",
+          "http://sd.sduc.site"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "蜡笔",
+      "name": "彩笔 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://www.fmcf.fun",
+          "https://www.mmpanpan.site",
+          "http://tvpanpan.site",
+          "http://www.tvpanpan.site"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "多多",
+      "name": "满满 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://tv.yydsys.top",
+          "https://tv.yydsys.cc",
+          "https://tv.214521.xyz"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "八零",
+      "name": "八零后 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://woog.nxog.eu.org",
+          "https://ogkk.nxog.eu.org",
+          "https://woog.430520.xyz"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "虎斑",
+      "name": "虎纹 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "http://xhban.xyz",
+          "http://38.76.197.172:16969"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "讴歌",
+      "name": "颂歌 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://woog.nxog.eu.org",
+          "https://ogkk.nxog.eu.org",
+          "https://woog.nxog.fun",
+          "https://woog.430520.xyz"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "花卷",
+      "name": "花馍 | 4K",
+      "type": 3,
+      "api": "csp_PanWebShareHJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://www.hjzhencai.top",
+          "https://www.huanjuanwp.shop"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "种子",
+      "name": "籽粒 | 4K",
+      "type": 3,
+      "api": "csp_SeedHub",
+      "searchable": 1,
+      "quickSearch": 0,
+      "ext": {
+        "site": [
+          "https://seedog.cc",
+          "https://seeduck.cc",
+          "https://hubdog.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "立播",
+      "name": "立即播 | 4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "https://www.libvio.to",
+      "timeout": 60
+    },
+    {
+      "key": "搬运",
+      "name": "货运 | 4K",
+      "type": 3,
+      "api": "csp_BanYunDao",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 60
+    },
+    {
+      "key": "指南",
+      "name": "罗盘 | 4K",
+      "type": 3,
+      "api": "csp_4KZhinan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://4kzn.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "小丑",
+      "name": "丑角 | 4K",
+      "type": 3,
+      "api": "csp_4KZhinan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://4kxc.com"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "茉莉",
-      "name": "茉莉 | 4K",
+      "name": "素馨 | 4K",
       "type": 3,
       "api": "csp_HDmoli",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://www.hdmoli.me",
@@ -48,27 +312,25 @@
     },
     {
       "key": "爱盼",
-      "name": "爱盼 | 4K",
+      "name": "期盼 | 4K",
       "type": 3,
       "api": "csp_AiPan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60
     },
     {
       "key": "移动",
-      "name": "移动 | 4K",
+      "name": "迁徙 | 4K",
       "type": 3,
       "api": "csp_Yidong4K",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60
     },
     {
       "key": "即刻",
-      "name": "即刻 | 4K",
+      "name": "即时 | 4K",
       "type": 3,
       "api": "csp_Jike",
       "searchable": 1,
@@ -78,7 +340,7 @@
     },
     {
       "key": "双星",
-      "name": "双星 | 4K",
+      "name": "双子星 | 4K",
       "type": 3,
       "api": "csp_ShuangXing",
       "searchable": 1,
@@ -87,18 +349,8 @@
       "timeout": 60
     },
     {
-      "key": "TVB云播",
-      "name": "TVB云播 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppTVB",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1
-    },
-    {
       "key": "河豚影视",
-      "name": "河豚 | 免扫4K",
+      "name": "气泡鱼 | 免扫4K",
       "type": 3,
       "api": "csp_AppHT",
       "searchable": 1,
@@ -106,18 +358,8 @@
       "filterable": 1
     },
     {
-      "key": "枫叶影视",
-      "name": "枫叶 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppFENGYE",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "热播影视",
-      "name": "热播 | 免扫4K",
+      "name": "热映 | 免扫4K",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -129,7 +371,7 @@
     },
     {
       "key": "未来影视",
-      "name": "未来 | 免扫4K",
+      "name": "来日 | 免扫4K",
       "type": 3,
       "api": "csp_AppWL",
       "searchable": 1,
@@ -138,7 +380,7 @@
     },
     {
       "key": "快映fox",
-      "name": "快映 | 免扫4K",
+      "name": "疾映 | 免扫4K",
       "type": 3,
       "api": "csp_AppFox",
       "searchable": 1,
@@ -148,7 +390,7 @@
     },
     {
       "key": "一起看影视",
-      "name": "一起看 | 免扫4K",
+      "name": "共赏 | 免扫4K",
       "type": 3,
       "api": "csp_AppYQK",
       "searchable": 1,
@@ -157,7 +399,7 @@
     },
     {
       "key": "咕噜",
-      "name": "咕噜 | 免扫4K",
+      "name": "轱辘 | 免扫4K",
       "type": 3,
       "api": "csp_Gulu",
       "searchable": 1,
@@ -166,7 +408,7 @@
     },
     {
       "key": "极影",
-      "name": "极影 | 免扫4K",
+      "name": "极致 | 免扫4K",
       "type": 3,
       "api": "https://easy888.dpdns.org/js/极影.js",
       "searchable": 1,
@@ -178,7 +420,7 @@
     },
     {
       "key": "多多影视",
-      "name": "多多 | 免扫4K",
+      "name": "满满 | 免扫4K",
       "type": 3,
       "api": "csp_YunDuo",
       "searchable": 1,
@@ -211,7 +453,7 @@
     },
     {
       "key": "韩圈",
-      "name": "韩圈 | 免扫4K",
+      "name": "韩流 | 免扫4K",
       "type": 3,
       "api": "csp_Hxq",
       "searchable": 1,
@@ -220,7 +462,7 @@
     },
     {
       "key": "师兄",
-      "name": "师兄 | 免扫4K",
+      "name": "大徒弟 | 免扫4K",
       "type": 3,
       "api": "csp_AppV7",
       "ext": {
@@ -239,7 +481,7 @@
     },
     {
       "key": "剧圈99",
-      "name": "剧圈 | 免扫4K",
+      "name": "剧坛 | 免扫4K",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -253,7 +495,7 @@
     },
     {
       "key": "半日99",
-      "name": "半日 | 免扫4K",
+      "name": "半日暇 | 免扫4K",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -267,7 +509,7 @@
     },
     {
       "key": "天堂",
-      "name": "天堂 | 免扫4K",
+      "name": "影乐园 | 免扫4K",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -287,7 +529,7 @@
     },
     {
       "key": "苹果",
-      "name": "苹果 | 免扫4K",
+      "name": "青苹 | 免扫4K",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -308,7 +550,7 @@
     },
     {
       "key": "橘汁",
-      "name": "橘汁 | 免扫4K",
+      "name": "橘浆 | 免扫4K",
       "type": 3,
       "api": "csp_AppJZ",
       "searchable": 1,
@@ -317,7 +559,7 @@
     },
     {
       "key": "华谊",
-      "name": "华谊 | 免扫4K",
+      "name": "华友 | 免扫4K",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -337,7 +579,7 @@
     },
     {
       "key": "蓝鹰",
-      "name": "蓝鹰 | 免扫4K",
+      "name": "苍鹰 | 免扫4K",
       "type": 3,
       "api": "csp_AppQi",
       "searchable": 1,
@@ -352,7 +594,7 @@
     },
     {
       "key": "蓝鸟",
-      "name": "蓝鸟 | 免扫4K",
+      "name": "青鸟 | 免扫4K",
       "type": 3,
       "api": "csp_AppQi",
       "searchable": 1,
@@ -367,7 +609,7 @@
     },
     {
       "key": "魔方",
-      "name": "魔方 | 免扫4K",
+      "name": "幻方 | 免扫4K",
       "type": 3,
       "api": "csp_AppGet",
       "searchable": 1,
@@ -380,7 +622,7 @@
     },
     {
       "key": "王子",
-      "name": "王子 | 免扫4K",
+      "name": "储君 | 免扫4K",
       "type": 3,
       "api": "csp_AppGet",
       "searchable": 1,
@@ -410,14 +652,14 @@
     },
     {
       "key": "爱奇艺视频",
-      "name": "🥝爱奇艺 | 官方",
+      "name": "🥝猕猴桃 | 官方",
       "type": 3,
       "api": "https://easy888.dpdns.org/js/drpy2.min.js",
       "ext": "https://easy888.dpdns.org/lib/爱奇艺.js"
     },
     {
       "key": "优酷视频",
-      "name": "📺️优酷 | 官方",
+      "name": "📺️优裤 | 官方",
       "type": 3,
       "api": "https://easy888.dpdns.org/js/drpy2.min.js",
       "ext": "https://easy888.dpdns.org/lib/优酷.js"
@@ -437,44 +679,68 @@
       "ext": "https://easy888.dpdns.org/lib/B站.js"
     },
     {
-      "key": "dodotv22",
+      "key": "渡渡鸟",
       "name": "渡渡鸟 | 朝鲜族",
       "type": 3,
       "api": "csp_AppDODO",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://dodotv25.com"
+        ]
+      },
+      "timeout": 60
     },
     {
-      "key": "showtv20",
-      "name": "秀映 | 朝鲜族",
-      "type": 3,
-      "api": "csp_AppSHOWTV",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "meetgo17",
+      "key": "邂逅",
       "name": "邂逅 | 朝鲜族",
       "type": 3,
       "api": "csp_AppMEETGO",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://meetgo19.top"
+        ]
+      },
+      "timeout": 60
     },
     {
-      "key": "tvzzang5",
+      "key": "秀映",
+      "name": "秀映 | 朝鲜族",
+      "type": 3,
+      "api": "csp_AppSHOWTV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://showtv22.top"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "电视王",
       "name": "电视王 | 朝鲜族",
       "type": 3,
       "api": "csp_AppTVZZANG",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://tvzzang5.com"
+        ]
+      },
+      "timeout": 60
     },
     {
       "key": "八戒影视",
-      "name": "八戒 | 影视",
+      "name": "天蓬 | 影视",
       "type": 3,
       "api": "csp_AppBJ",
       "searchable": 1,
@@ -501,7 +767,7 @@
     },
     {
       "key": "可可影视",
-      "name": "可可 | 影视",
+      "name": "可可豆 | 影视",
       "type": 3,
       "api": "https://easy888.dpdns.org/py/可可影视.py",
       "searchable": 1,
@@ -510,7 +776,7 @@
     },
     {
       "key": "FreeOK",
-      "name": "FreeOK | 影视",
+      "name": "自由通 | 影视",
       "type": 3,
       "api": "https://easy888.dpdns.org/py/FreeOK.py",
       "searchable": 1,
@@ -518,8 +784,22 @@
       "filterable": 1
     },
     {
+      "key": "ACFun",
+      "name": "AC饭 | 合集",
+      "type": 3,
+      "api": "csp_ACFun",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
+    },
+    {
       "key": "哔哩合集",
-      "name": "哔哩 | 合集",
+      "name": "BB小电视 | 合集",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -537,7 +817,7 @@
     },
     {
       "key": "哔哩视频",
-      "name": "哔哩 | 视频",
+      "name": "BB小电视 | 视频",
       "type": 3,
       "api": "csp_BiliYS",
       "searchable": 1,
@@ -554,48 +834,48 @@
     },
     {
       "key": "三六零",
-      "name": "三六零 | 视频",
+      "name": "圆周 | 视频",
       "type": 3,
       "api": "csp_SP360"
     },
     {
       "key": "七猫短剧",
-      "name": "七猫 | 短剧",
+      "name": "七尾猫 | 短剧",
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama"
     },
     {
       "key": "河马短剧",
-      "name": "河马 | 短剧",
+      "name": "水马 | 短剧",
       "type": 3,
       "api": "csp_ShortHema",
       "genre": "shortdrama"
     },
     {
       "key": "围观短剧",
-      "name": "围观 | 短剧",
+      "name": "众览 | 短剧",
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama"
     },
     {
       "key": "好看短剧",
-      "name": "好看 | 短剧",
+      "name": "悦目 | 短剧",
       "type": 3,
       "api": "csp_ShortHaokan",
       "genre": "shortdrama"
     },
     {
       "key": "星芽短剧",
-      "name": "星芽 | 短剧",
+      "name": "星苗 | 短剧",
       "type": 3,
       "api": "csp_ShortXingya",
       "genre": "shortdrama"
     },
     {
       "key": "果果短剧",
-      "name": "果果 | 短剧",
+      "name": "果实 | 短剧",
       "type": 3,
       "api": "csp_XBPQ",
       "ext": {
@@ -608,7 +888,7 @@
     },
     {
       "key": "看剧",
-      "name": "看剧 | 影视",
+      "name": "观剧 | 影视",
       "type": 3,
       "api": "csp_KanJuAI"
     },
@@ -620,32 +900,25 @@
     },
     {
       "key": "星辰影视",
-      "name": "星辰 | 影视",
+      "name": "星汉 | 影视",
       "type": 3,
       "api": "csp_XingChen"
     },
     {
-      "key": "旺旺影视",
-      "name": "旺旺 | 影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200"
-    },
-    {
       "key": "独播影视",
-      "name": "独播 | 影视",
+      "name": "独映 | 影视",
       "type": 3,
       "api": "csp_Duboku"
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 | 影视",
+      "name": "葵花籽 | 影视",
       "type": 3,
       "api": "csp_Gz360"
     },
     {
       "key": "厂长影视",
-      "name": "厂长 | 影视",
+      "name": "厂主 | 影视",
       "type": 3,
       "api": "csp_Czsapp",
       "searchable": 1,
@@ -655,7 +928,7 @@
     },
     {
       "key": "金牌影视",
-      "name": "金牌 | 影视",
+      "name": "金奖 | 影视",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
@@ -669,7 +942,7 @@
     },
     {
       "key": "爱看机器人",
-      "name": "爱看 | 影视",
+      "name": "喜观 | 影视",
       "type": 3,
       "api": "csp_Ikanbot",
       "searchable": 1,
@@ -678,7 +951,7 @@
     },
     {
       "key": "1905",
-      "name": "1905 | 影视",
+      "name": "一九零五 | 影视",
       "type": 3,
       "api": "csp_Web1905",
       "searchable": 1,
@@ -714,7 +987,7 @@
     },
     {
       "key": "咕咕动漫",
-      "name": "咕咕 | 动漫",
+      "name": "斑鸠 | 动漫",
       "type": 3,
       "searchable": 1,
       "api": "csp_AppGet",
@@ -726,51 +999,33 @@
     },
     {
       "key": "赏月动漫",
-      "name": "赏月 | 动漫",
+      "name": "望月 | 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi"
     },
     {
-      "key": "稀饭动漫",
-      "name": "稀饭 | 动漫",
-      "type": 3,
-      "api": "csp_AnimeXifan"
-    },
-    {
       "key": "巴士动漫",
-      "name": "巴士 | 动漫",
+      "name": "公交 | 动漫",
       "type": 3,
       "api": "csp_AnimeBashi"
     },
     {
       "key": "吉里动漫",
-      "name": "吉里 | 动漫",
+      "name": "吉地 | 动漫",
       "type": 3,
       "api": "csp_AnimeGiri"
     },
     {
       "key": "花子动漫",
-      "name": "花子 | 动漫",
+      "name": "花朵 | 动漫",
       "type": 3,
       "api": "csp_AnimeHuazi"
     },
     {
       "key": "漫国动漫",
-      "name": "漫国 | 动漫",
+      "name": "漫画邦 | 动漫",
       "type": 3,
       "api": "csp_AnimeGHG"
-    },
-    {
-      "key": "荐片",
-      "name": "荐片 | 磁力",
-      "api": "csp_JianPian",
-      "type": 3,
-      "ext": {
-        "site": [
-          "https://www.whhyn.com",
-          "https://www.zxfmj.com"
-        ]
-      }
     },
     {
       "key": "New6v",
@@ -784,7 +1039,7 @@
     },
     {
       "key": "美剧迷",
-      "name": "美剧迷 | 磁力",
+      "name": "美剧痴 | 磁力",
       "type": 3,
       "api": "csp_MeijuMi",
       "searchable": 1,
@@ -793,7 +1048,7 @@
     },
     {
       "key": "迅雷吧",
-      "name": "迅雷吧 | 磁力",
+      "name": "疾雷吧 | 磁力",
       "type": 3,
       "api": "csp_Xunlei8",
       "searchable": 1,
@@ -803,7 +1058,7 @@
     },
     {
       "key": "电影港",
-      "name": "电影港 | 磁力",
+      "name": "影埠 | 磁力",
       "type": 3,
       "api": "csp_DianYingG",
       "searchable": 1,
@@ -940,7 +1195,7 @@
     },
     {
       "key": "瓜子体育",
-      "name": "瓜子 | 体育",
+      "name": "葵花籽 | 体育",
       "type": 3,
       "api": "csp_SportsGuazi",
       "searchable": 0,
@@ -988,7 +1243,7 @@
     },
     {
       "key": "蜻蜓FM",
-      "name": "蜻蜓 | FM",
+      "name": "红蜻 | FM",
       "type": 3,
       "api": "csp_QingtingFM",
       "searchable": 0,
@@ -1000,7 +1255,7 @@
     },
     {
       "key": "听友听书",
-      "name": "听友 | 听书",
+      "name": "听众 | 听书",
       "type": 3,
       "api": "csp_TingTingyou",
       "searchable": 1,
@@ -1024,7 +1279,7 @@
     },
     {
       "key": "堇夏听书",
-      "name": "堇夏 | 听书",
+      "name": "紫夏 | 听书",
       "type": 3,
       "api": "csp_TingJinxia",
       "searchable": 1,
@@ -1037,7 +1292,7 @@
     },
     {
       "key": "博看听书",
-      "name": "博看 | 听书",
+      "name": "广览 | 听书",
       "type": 3,
       "api": "csp_TingBokan",
       "searchable": 1,
@@ -1074,7 +1329,7 @@
     },
     {
       "key": "兔小贝",
-      "name": "兔小贝 | 知识",
+      "name": "兔宝宝 | 知识",
       "type": 3,
       "api": "csp_TuXiaoBei",
       "searchable": 1,
@@ -1087,7 +1342,7 @@
     },
     {
       "key": "贝乐虎",
-      "name": "贝乐虎 | 知识",
+      "name": "宝乐虎 | 知识",
       "type": 3,
       "api": "csp_BeiLeHu",
       "searchable": 1,
@@ -1100,7 +1355,7 @@
     },
     {
       "key": "哔哩哔哩音乐",
-      "name": "哔哩 | 音乐",
+      "name": "BB小电视 | 音乐",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
@@ -1117,7 +1372,7 @@
     },
     {
       "key": "哔哩哔哩听书",
-      "name": "哔哩 | 听书",
+      "name": "BB小电视 | 听书",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
@@ -1134,7 +1389,7 @@
     },
     {
       "key": "哔哩哔哩相声",
-      "name": "哔哩 | 相声",
+      "name": "BB小电视 | 相声",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
@@ -1151,7 +1406,7 @@
     },
     {
       "key": "哔哩哔哩小品",
-      "name": "哔哩 | 小品",
+      "name": "BB小电视 | 小品",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
@@ -1168,7 +1423,7 @@
     },
     {
       "key": "哔哩哔哩戏曲",
-      "name": "哔哩 | 戏曲",
+      "name": "BB小电视 | 戏曲",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
@@ -1267,7 +1522,7 @@
     },
     {
       "key": "养生堂",
-      "name": "养生堂 | 知识",
+      "name": "颐养 | 知识",
       "type": 3,
       "api": "csp_YST",
       "searchable": 0,
@@ -1303,7 +1558,64 @@
   ],
   "lives": [
     {
-      "name": "央广",
+      "name": "自用",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/tulr",
+      "playerType": 2,
+      "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "正常自用",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/zyong",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "name": "正常自用e",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/jnbb/he/result.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "name": "正常自用b",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/jnbb/b/result.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "name": "📡央视频git",
+      "url": "./yangshipin.py",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+      "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
+      "epg": "http://epg.51zmt.top:8000/e.xml",
+      "logo": "https://tb.zbds.top/logo/{name}.png",
+      "timeout": 7
+    },
+    {
+      "name": "📡央视频网链1",
+      "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+      "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
+      "epg": "http://epg.51zmt.top:8000/e.xml",
+      "logo": "https://tb.zbds.top/logo/{name}.png",
+      "timeout": 7
+    },
+    {
+      "name": "央视频网链2",
+      "url": "https://gitee.com/kevin0973/lc/raw/master/lib/yangshipin.py",
+      "ext": {},
+      "type": 3,
+      "playerType": 2
+    },
+    {
+      "name": "Easy央广",
       "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
       "timeout": 10,
@@ -1311,25 +1623,9 @@
       "playerType": 2
     },
     {
-      "name": "自测",
+      "name": "央广-聚合",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/turl",
-      "timeout": 10,
-      "changeable": 1,
-      "playerType": 2
-    }, 
-    {
-      "name": "自用",
-      "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/KTogithub/tbox/refs/heads/main/tulr",
-      "timeout": 10,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
-      "name": "Easy-体育赛事",
-      "type": 0,
-      "url": "https://sports.easyzz.dpdns.org/live.m3u=187675",
+      "url": "http://45.192.97.170:5211/801210",
       "timeout": 10,
       "changeable": 1,
       "playerType": 2
@@ -1340,6 +1636,11 @@
       "name": "聚合",
       "type": 3,
       "url": "Web"
+    },
+    {
+      "name": "小白解析（自行替换token）",
+      "type": 1,
+      "url": "https://api.52xiaobai.cn/api/parse.php?token=123456&url="
     },
     {
       "name": "虾米",
