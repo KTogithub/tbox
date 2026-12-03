@@ -641,6 +641,14 @@
   ],
   "lives": [
     {
+      "name": "河北电信",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/组播_河北电信.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
       "name": "综合",
       "type": 0,
       "url": "http://193.123.86.190:14888/TV/iptv.php",
