@@ -641,6 +641,22 @@
   ],
   "lives": [
     {
+      "name": "北京联通",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/组播_河北联通.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "name": "组播",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
       "name": "河北联通",
       "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/组播_河北联通.txt",
