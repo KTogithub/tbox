@@ -967,7 +967,7 @@
         "hd.ffzy"
       ],
       "regex": [
-        #EXT-X-DISCONTINUITY\s*#EXTINF:4\.866667,.+?#EXT-X-DISCONTINUITY
+        "#EXT-X-DISCONTINUITY\s*#EXTINF:4\.866667,.+?#EXT-X-DISCONTINUITY"
       ]
     },
     {
